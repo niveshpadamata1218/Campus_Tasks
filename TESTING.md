@@ -55,7 +55,7 @@ The backend API tests use Supertest with an in-memory MongoDB, so they do not ne
 | Build, lint, and automated tests | PASS | Current results are listed below. |
 | Public GitHub repository | PASS | [niveshpadamata1218/Campus_Tasks](https://github.com/niveshpadamata1218/Campus_Tasks) exists and the `main` branch is pushed. |
 | Live deployment URLs | NOT REQUIRED | The supplied assessment email asks for a public GitHub repository but does not require deployment links. |
-| Code0 activity evidence | PASS | Three activity categories are documented from the supplied Code0 screenshots/report: backend API validation tests, frontend utility tests, and frontend lint. The test runs were reported within one Code0 validation session. |
+| Code0 activity evidence | PASS | Four check categories are documented: backend API validation tests, frontend utility tests, frontend lint, and frontend production build. Backend and frontend test results were reported within the same validation session; lint and build have separate task evidence. |
 | Real Atlas connection | NOT VERIFIED | Local `.env` is absent; the API tests use an in-memory MongoDB instance. |
 
 ## Manual browser walkthrough

@@ -36,9 +36,17 @@ The following activities are documented from the Code0 screenshots supplied for 
 
 - **Independent follow-up:** Ran `npm --prefix frontend run lint`: **PASS**.
 
+## Activity 4 — Verify the frontend production build
+
+- **Code0 task:** Run `npm --prefix frontend run build`; do not edit files or open/read `.env` files; report PASS or FAIL.
+- **What Code0 did:** Ran the frontend production build and reported the exact command and result.
+- **Code0-reported result:** **PASS**.
+- **Evidence:** ![CodeZero frontend production build PASS result](./docs/code0-evidence/code0-frontend-build.png)
+- **Independent follow-up:** Ran `npm --prefix frontend run build` in this workspace: **PASS**, 2,307 modules transformed.
+
 ## Assessment evidence status
 
-Three Code0 activities are documented from the supplied screenshots and their test report: backend validation/API tests, frontend utility tests, and frontend lint. The test categories were reported within one Code0 result, so explain honestly that they occurred as part of the same validation session. Keep the screenshots and follow-up command results as evidence; do not imply that each category was a separate Code0 session.
+Four concrete Code0 check categories are documented: backend API validation tests, frontend utility tests, frontend lint, and the production build. The backend and frontend test results were reported within the same validation session; lint and the build have separate task evidence. Keep that distinction clear when describing the activities.
 
 ## How to describe the work in an interview
 

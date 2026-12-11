@@ -210,7 +210,7 @@ The images below were captured from the running frontend connected to the tempor
 
 ## AI-assisted development record
 
-Code0 was used to review task API validation, report backend and frontend test results, and run frontend lint. Evidence screenshots: [validation prompt](./docs/code0-evidence/code0-validation-prompt.png), [validation results](./docs/code0-evidence/code0-validation-results.png), and [frontend lint result](./docs/code0-evidence/code0-frontend-lint.png). The activity details and independent verification are in [CODE0_USAGE.md](./CODE0_USAGE.md).
+Code0 was used to review task API validation, report backend and frontend test results, run frontend lint, and verify the frontend production build. Evidence screenshots: [validation prompt](./docs/code0-evidence/code0-validation-prompt.png), [validation results](./docs/code0-evidence/code0-validation-results.png), [frontend lint result](./docs/code0-evidence/code0-frontend-lint.png), and [frontend build result](./docs/code0-evidence/code0-frontend-build.png). The activity details and independent verification are in [CODE0_USAGE.md](./CODE0_USAGE.md).
 
 ## Known limitations
 
