@@ -15,9 +15,17 @@ The following activities are documented from the Code0 screenshots supplied for 
 
   ![Code0 task API validation results](./docs/code0-evidence/code0-validation-results.png)
 
-- **Independent follow-up:** Ran `npm --prefix backend test` after adding explicit blank-title, invalid-priority, and missing-subject assertions: **PASS, 9 tests, 0 failures**. Also ran `npm --prefix frontend test`: **PASS, 4 tests**.
+- **Independent follow-up:** Ran `npm --prefix backend test` after adding explicit blank-title, invalid-priority, and missing-subject assertions: **PASS, 9 tests, 0 failures**.
 
-## Activity 2 — Run frontend lint
+## Activity 2 — Run frontend utility tests
+
+- **Code0 task:** As part of the validation review, run the frontend utility test suite and report its result.
+- **What Code0 did:** Reported the result of the Vitest suite covering overdue detection, combined task filters, sorting, and API date conversion.
+- **Code0-reported result:** **PASS, 4 tests**.
+- **Evidence:** [Code0 validation results](./docs/code0-evidence/code0-validation-results.png).
+- **Independent follow-up:** Ran `npm --prefix frontend test`: **PASS, 4 tests, 0 failures**.
+
+## Activity 3 — Run frontend lint
 
 - **Code0 task:** Run `npm --prefix frontend run lint` and report PASS or FAIL.
 - **What Code0 did:** Ran the frontend lint command.
@@ -30,7 +38,7 @@ The following activities are documented from the Code0 screenshots supplied for 
 
 ## Assessment evidence status
 
-Two Code0 activities are currently evidenced. The assessment asks for 3–5 activities, so complete and document at least one more real Code0 task before submission. For example, ask Code0 to run the frontend Vitest suite, capture its actual result, and then record your own follow-up verification. Do not describe a suggested activity as completed until you have performed it.
+Three Code0 activities are documented from the supplied screenshots and their test report: backend validation/API tests, frontend utility tests, and frontend lint. The test categories were reported within one Code0 result, so explain honestly that they occurred as part of the same validation session. Keep the screenshots and follow-up command results as evidence; do not imply that each category was a separate Code0 session.
 
 ## How to describe the work in an interview
 

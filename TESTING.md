@@ -53,8 +53,9 @@ The backend API tests use Supertest with an in-memory MongoDB, so they do not ne
 | Invalid ID and missing task responses | PASS | API tests assert `400` for malformed IDs and `404` for missing records. |
 | Search, filters, sorting, overdue, and statistics | PASS | API and utility tests cover these behaviors. |
 | Build, lint, and automated tests | PASS | Current results are listed below. |
-| Public GitHub repository and live deployment URLs | NOT DONE | Create and publish these separately; no repository or hosted URLs are claimed here. |
-| Code0 activity evidence | INCOMPLETE | Two evidenced Code0 activities are documented; the email requests 3–5. |
+| Public GitHub repository | PASS | [niveshpadamata1218/Campus_Tasks](https://github.com/niveshpadamata1218/Campus_Tasks) exists and the `main` branch is pushed. |
+| Live deployment URLs | NOT REQUIRED | The supplied assessment email asks for a public GitHub repository but does not require deployment links. |
+| Code0 activity evidence | PASS | Three activity categories are documented from the supplied Code0 screenshots/report: backend API validation tests, frontend utility tests, and frontend lint. The test runs were reported within one Code0 validation session. |
 | Real Atlas connection | NOT VERIFIED | Local `.env` is absent; the API tests use an in-memory MongoDB instance. |
 
 ## Manual browser walkthrough

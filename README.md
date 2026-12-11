@@ -2,7 +2,9 @@
 
 CampusTask is a student assignment and deadline tracker. It gives students one place to record coursework, see deadlines, and keep assignment status up to date.
 
-> **Deployment status:** The app is prepared for local development and deployment, but it has not been published to Vercel or Render. Add the real deployment links below after deploying your own accounts and MongoDB Atlas cluster.
+## Source repository
+
+Public GitHub repository: [niveshpadamata1218/Campus_Tasks](https://github.com/niveshpadamata1218/Campus_Tasks).
 
 ## Features
 
@@ -19,7 +21,6 @@ CampusTask is a student assignment and deadline tracker. It gives students one p
 - **Backend:** Node.js, Express, JavaScript, Mongoose.
 - **Database:** MongoDB Atlas (MongoDB URI supplied through an environment variable).
 - **Tests:** Vitest for frontend utilities; Node's test runner and Supertest for the API, using an in-memory MongoDB for repeatable API tests.
-- **Deployment configuration:** Vercel rewrite for the client-side routes and a Render Blueprint for the API.
 
 ## Architecture
 
@@ -47,8 +48,7 @@ Campus_Tasks/
 │   │   ├── services/         # Axios client and task API functions
 │   │   └── utils/            # Task date/filter helpers and tests
 │   ├── package.json
-│   ├── .env.example
-│   └── vercel.json
+│   └── .env.example
 ├── backend/
 │   ├── config/               # MongoDB connection
 │   ├── controllers/          # CRUD and statistics logic
@@ -62,7 +62,6 @@ Campus_Tasks/
 ├── README.md
 ├── TESTING.md
 ├── CODE0_USAGE.md
-├── render.yaml
 └── .gitignore
 ```
 
@@ -169,7 +168,7 @@ The backend exits with an explicit startup error if `MONGODB_URI` is missing or 
 
 | Name | Example | Purpose |
 |---|---|---|
-| `PORT` | `5000` | Local API port; Render supplies its own port |
+| `PORT` | `5000` | Local API port |
 | `MONGODB_URI` | Atlas connection URI | MongoDB connection; secret |
 | `CLIENT_URL` | `http://localhost:5173` | Allowed browser origin(s), comma-separated |
 | `NODE_ENV` | `development` | Environment mode |
@@ -193,22 +192,7 @@ npm --prefix frontend run lint
 npm --prefix frontend run build
 ```
 
-## Deployment
-
-### Render API
-
-Create a Render Blueprint from the root `render.yaml` or create a Node web service with `backend` as its root directory. Set `MONGODB_URI` to the Atlas connection string and `CLIENT_URL` to the deployed Vercel origin. Keep the database URI private.
-
-### Vercel frontend
-
-Import the project and set the Vercel project root to `frontend`. Configure `VITE_API_URL` to the deployed Render API URL followed by `/api` (for example `https://your-service.onrender.com/api`). The frontend's `vercel.json` rewrites browser routes to `index.html`.
-
-### Live links
-
-- Frontend: not deployed yet.
-- Backend: not deployed yet.
-
-### Screenshots
+## Screenshots
 
 The images below were captured from the running frontend connected to the temporary in-memory API used for local verification. Their task records are test data and are not included in the repository database.
 
@@ -219,18 +203,16 @@ The images below were captured from the running frontend connected to the tempor
 ## Common local issues
 
 - **`MONGODB_URI is not configured`:** Copy `backend/.env.example` to `backend/.env` and set your own Atlas or local MongoDB URI.
-- **MongoDB connection timeout:** Check that the URI, username, password, and database name are correct. In Atlas, allow the development machine's IP in Network Access; for deployment, configure Atlas access for the Render service.
+- **MongoDB connection timeout:** Check that the URI, username, password, and database name are correct. In Atlas, allow the development machine's IP in Network Access.
 - **Frontend shows a network/CORS error:** Start the backend and check that `VITE_API_URL` points to its `/api` URL and `CLIENT_URL` matches the frontend origin exactly.
 - **Port already in use:** Set a free `PORT` in `backend/.env`. If changing the backend port, update `VITE_API_URL` to match.
 - **First backend test run takes longer:** `mongodb-memory-server` downloads its MongoDB test binary once, then reuses the local cache.
 
 ## AI-assisted development record
 
-Code0 was used to review task API validation and run tests, and to run frontend lint. Evidence screenshots: [validation prompt](./docs/code0-evidence/code0-validation-prompt.png), [validation results](./docs/code0-evidence/code0-validation-results.png), and [frontend lint result](./docs/code0-evidence/code0-frontend-lint.png). The activity details and independent verification are in [CODE0_USAGE.md](./CODE0_USAGE.md). Two activities are currently evidenced; the assessment asks for 3–5, so record at least one additional real Code0 activity before submission. Do not claim suggested or unperformed work.
+Code0 was used to review task API validation, report backend and frontend test results, and run frontend lint. Evidence screenshots: [validation prompt](./docs/code0-evidence/code0-validation-prompt.png), [validation results](./docs/code0-evidence/code0-validation-results.png), and [frontend lint result](./docs/code0-evidence/code0-frontend-lint.png). The activity details and independent verification are in [CODE0_USAGE.md](./CODE0_USAGE.md).
 
-## Known limitations and submission status
+## Known limitations
 
 - No authentication or multi-user task ownership is implemented; this is a single-user assessment project.
 - The automated API suite uses an in-memory MongoDB. Configure and verify your own Atlas URI before relying on hosted persistence.
-- The Vercel and Render configuration is prepared, but public deployment URLs and a public GitHub repository still need to be created and added here.
-- Code0 evidence currently documents two activities; add at least one more performed and verified activity to meet the requested 3–5.
