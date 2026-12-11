@@ -48,7 +48,7 @@ The backend API tests use Supertest with an in-memory MongoDB, so they do not ne
 | Practical student assignment/deadline tracker | PASS | Dashboard and task workflows are implemented. |
 | React frontend and responsive pages | PASS | Dashboard, task list, create/edit, details, and not-found routes are implemented; manual browser checks covered the core task flow. |
 | Express REST API and CRUD | PASS | Supertest exercises create, read, update, and delete endpoints. |
-| MongoDB data model and persistence | PASS (automated) | API suite uses MongoDB Memory Server; a real MongoDB Atlas connection has not been verified here. |
+| MongoDB data model and persistence | PASS (automated) | API tests exercise Mongoose with MongoDB Memory Server. Separately, the configured local MongoDB connection returned `200` from `/api/health`; CRUD persistence against Atlas across a restart was not tested. |
 | Required fields and invalid date/value rejection | PASS | API tests cover missing title, subject, due date, whitespace-only title, impossible date, invalid priority, and invalid status. |
 | Invalid ID and missing task responses | PASS | API tests assert `400` for malformed IDs and `404` for missing records. |
 | Search, filters, sorting, overdue, and statistics | PASS | API and utility tests cover these behaviors. |
@@ -56,7 +56,6 @@ The backend API tests use Supertest with an in-memory MongoDB, so they do not ne
 | Public GitHub repository | PASS | [niveshpadamata1218/Campus_Tasks](https://github.com/niveshpadamata1218/Campus_Tasks) exists and the `main` branch is pushed. |
 | Live deployment URLs | NOT REQUIRED | The supplied assessment email asks for a public GitHub repository but does not require deployment links. |
 | Code0 activity evidence | PASS | Four check categories are documented: backend API validation tests, frontend utility tests, frontend lint, and frontend production build. Backend and frontend test results were reported within the same validation session; lint and build have separate task evidence. |
-| Configured MongoDB connection health | PASS | Started the backend from the local environment and `/api/health` returned `200` with database status `ok`; automated CRUD tests use MongoDB Memory Server, so Atlas persistence across restarts is not covered. |
 
 ## Manual browser walkthrough
 

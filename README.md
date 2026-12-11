@@ -1,6 +1,6 @@
 # CampusTask
 
-CampusTask is a student assignment and deadline tracker. It gives students one place to record coursework, see deadlines, and keep assignment status up to date.
+I built CampusTask around a familiar student problem: assignments and deadlines can end up scattered across notes and different platforms. The app brings them into one task list, so it is easier to see what is due and update progress.
 
 ## Source repository
 
