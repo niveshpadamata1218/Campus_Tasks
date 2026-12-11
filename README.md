@@ -215,4 +215,4 @@ Code0 was used to review task API validation, report backend and frontend test r
 ## Known limitations
 
 - No authentication or multi-user task ownership is implemented; this is a single-user assessment project.
-- The automated API suite uses an in-memory MongoDB. Configure and verify your own Atlas URI before relying on hosted persistence.
+- The automated API suite uses an in-memory MongoDB; it does not test data persistence across restarts in Atlas.

@@ -56,7 +56,7 @@ The backend API tests use Supertest with an in-memory MongoDB, so they do not ne
 | Public GitHub repository | PASS | [niveshpadamata1218/Campus_Tasks](https://github.com/niveshpadamata1218/Campus_Tasks) exists and the `main` branch is pushed. |
 | Live deployment URLs | NOT REQUIRED | The supplied assessment email asks for a public GitHub repository but does not require deployment links. |
 | Code0 activity evidence | PASS | Four check categories are documented: backend API validation tests, frontend utility tests, frontend lint, and frontend production build. Backend and frontend test results were reported within the same validation session; lint and build have separate task evidence. |
-| Real Atlas connection | NOT VERIFIED | Local `.env` is absent; the API tests use an in-memory MongoDB instance. |
+| Configured MongoDB connection health | PASS | Started the backend from the local environment and `/api/health` returned `200` with database status `ok`; automated CRUD tests use MongoDB Memory Server, so Atlas persistence across restarts is not covered. |
 
 ## Manual browser walkthrough
 
